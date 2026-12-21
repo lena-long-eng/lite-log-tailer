@@ -1,0 +1,12 @@
+# lena-long-eng local ignores (45dcf1)
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+dist/
+build/
+*.egg-info/
+.venv/
+.coverage
+coverage.xml
+*.log
